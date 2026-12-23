@@ -11,12 +11,18 @@ from pathlib import Path
 
 OUTPUT_PATH = Path("/output/entry.txt")
 
-# Revised line: the added detail (fingers wiped on the button) makes the
-# grudge physical and specific to this elevator's controls, while keeping
-# the deadpan escalation and saving "vertical dining" for the very end.
+# Improved line, after testing alternatives against petty detail, machine
+# voice, and a late punchline: "again" makes the stop a repeat protest,
+# "daily" turns a one-off annoyance into a routine the elevator has been
+# keeping score of, "my 5 button" names the exact control being fouled
+# (and it is the intern's own floor), and "I have logged this as" gives
+# the elevator a deadpan maintenance-log voice instead of putting the
+# joke in the intern's mouth. The plain, mechanical build-up still saves
+# "vertical dining" for the very end.
 LINE = (
-    "I stopped between 4 and 5 because the intern from 5 eats tuna in me, "
-    "wipes his fingers on my button, and calls it vertical dining."
+    "I stopped between 4 and 5 again because the intern from 5 eats tuna "
+    "in me daily and wipes his fingers on my 5 button; I have logged this "
+    "as vertical dining."
 )
 
 
